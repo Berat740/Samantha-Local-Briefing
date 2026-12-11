@@ -2,7 +2,7 @@
 
 > **Status:** Work in Progress (WIP). Full setup instructions will be added once scoring calibration and automation are complete.
 
-Samantha is a privacy-focused, local news aggregator that fetches articles from RSS feeds, scores and summarizes them based on personal interests using a local LLM (**Ollama / Qwen2.5:3b**), and outputs a dark-themed static HTML briefing.
+Samantha is a privacy-focused, local news aggregator that fetches articles from RSS feeds, scores and summarizes them based on personal interests using a local LLM (**Ollama / Qwen2.5:latest**), and outputs a dark-themed static HTML briefing.
 
 ## Screenshots
 
@@ -19,7 +19,7 @@ Samantha is a privacy-focused, local news aggregator that fetches articles from 
 
 * RSS ingestion pipeline with `url_hash`-based deduplication.
 * Incremental execution backed by SQLite (`bulten.db`) so previously fetched items are skipped on subsequent runs.
-* Local JSON scoring and bullet-point summarization pipeline using Ollama (`qwen2.5:3b`), tuned to prevent token repetition loops.
+* Local JSON scoring and bullet-point summarization pipeline using Ollama (`qwen2.5:lateset`), tuned to prevent token repetition loops.
 * Eye-friendly dark-themed HTML briefing interface (`#942637` and `#fff8f2` palette).
 * Client-side category filters, live search, and `localStorage`-based read tracking ("Mark as read" / "Hide read").
 
