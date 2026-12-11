@@ -11,7 +11,7 @@ Samantha is a privacy-focused, local news aggregator that fetches articles from 
 ## Tech Stack
 
 * **Backend / Pipeline:** Python, `feedparser`, `trafilatura`, `PyYAML`, `requests`
-* **Local LLM:** Ollama (`qwen2.5:3b`)
+* **Local LLM:** Ollama (`qwen2.5:latest`)
 * **Database:** SQLite (`bulten.db` — incremental processing & deduplication)
 * **Frontend:** Static HTML/CSS/JS generated via `Jinja2`
 
